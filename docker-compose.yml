@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  tgbot:
+    container_name: ${PREFIX}
+    build: .
+    command: make run.bot
+    environment:
+      - PROJECT_NAME=${PREFIX}
+      - TG_TOKEN=${TG_TOKEN}
+    restart: unless-stopped

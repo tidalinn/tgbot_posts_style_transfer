@@ -1,0 +1,4 @@
+# https://pytorch.org/get-started/previous-versions/
+--index-url https://download.pytorch.org/whl/cpu
+torch==2.7.0
+torchvision==0.22.0
