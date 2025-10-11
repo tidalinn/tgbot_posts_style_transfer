@@ -1,0 +1,13 @@
+# cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# files
+.env
+*.log
+*.json
+*.bin
+
+# directories
+output/

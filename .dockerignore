@@ -1,0 +1,17 @@
+**/__pycache__/
+
+.env*
+
+.git
+.gitignore
+.dockerignore
+
+docker-compose.yml
+Dockerfile
+
+.pre-commit-config.yaml
+setup.cfg
+
+*.md
+
+output/
