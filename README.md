@@ -1,7 +1,7 @@
 # Telegram-бот для переноса стиля постов
 >[Тестовое задание для ML-инженера](https://docs.google.com/document/d/1BrmL87QOb1S-DeDQIDewK28219flKWtCkSkYrbO05-A/edit?tab=t.zgdpjzx0w9if)
 
-Стек: Python, Docker, Telegram, OpenAI API
+Стек: Python, Docker, Telegram, OpenAI API, Render
 
 ## Описание
 >[Telegram-бот PostsStyleTransferBot](https://t.me/PostsStyleTransferBot)
